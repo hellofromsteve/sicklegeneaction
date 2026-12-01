@@ -1,4 +1,4 @@
-<x-layout title="Our Mision & Vision" description="Our mission is to build on 30 years of progress in Ghana; our vision is a Ghana where Sickle Cell Warriors live free of preventable pain and premature loss of life." image="img/about/healthy_baby.jpg">
+<x-layout title="Our Mission & Vision" description="Our mission is to build on 30 years of progress in Ghana; our vision is a Ghana where Sickle Cell Warriors live free of preventable pain and premature loss of life." image="img/about/healthy_baby.jpg">
 
     <!-- About Us Start -->
     <div class="help-area pt-10 pb-115 ptb-sm-60 ">
@@ -10,7 +10,7 @@
         <div class="">
             <div class="container">
 
-                <h3 class="pt-20">Our Mision</h3>
+                <h3 class="pt-20">Our Mission</h3>
 
                 <div class="text-justify pt-10" >
                     <p class="text-black"><strong>To help preserve and build upon the extensive groundwork that has been laid in Ghana, over the past 30 years, and to support efforts to scale up strategies that have been proven to save lives and significantly reduce the pain and disability that our Sickle Cell Warriors and their Families experience.</strong></p>
